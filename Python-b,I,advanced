@@ -1,0 +1,20 @@
+Exercícios utilizando str,int,float
+
+1)num=input("digite seu primeiro numero:")
+num2=input("digite o seu segundo número:")
+soma=(int(num))+(int(num2))
+print(f'o resultado é:{soma}')
+
+2)TempCelsus=input('Digite a temperatura em celsus:')
+Resultado=float(TempCelsus) * float(1.8+32)
+print(f'A temperatura em Fahrenheit é:{Resultado}')
+
+3)nome=input('digite seu nome:')
+sobrenome=input('Digite o sobrenome')
+print(f'Seja bem vindo: {nome}{sobrenome}')
+
+4)idade=input ('qual a sua idade?')
+if idade>18:
+ print('maior que 18')
+else:
+    print('menor que 18')
